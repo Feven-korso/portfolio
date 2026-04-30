@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Feven Korso Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">Loading Portfolio...</div>
+<nav id="navbar">
+<h1>Feven Korso</h1>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<header class="hero">
+<div class="hero-text">
+<h2 id="typing"></h2>
+<p>Third-year Software Engineering student and Fullstack Developer focused on modern, responsive and useful web applications.</p>
+<button onclick="scrollToSection('projects')">View Projects</button>
+</div>
+<img src="profile.png" alt="Profile">
+</header>
+
+<section id="about" class="reveal">
+<h2>About Me</h2>
+<p>I’m Feven Korso, studying Software Engineering at Adama Science and Technology University. I build websites, management systems, and fullstack solutions using modern tools. I enjoy learning, solving problems, and creating clean user experiences.</p>
+</section>
+
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+<div class="cards">
+<div>HTML</div><div>CSS</div><div>JavaScript</div><div>PHP</div>
+<div>Python</div><div>Java</div><div>MySQL</div><div>GitHub</div>
+</div>
+</section>
+
+<section id="projects" class="reveal">
+<h2>Projects</h2>
+<div class="cards">
+<a href="https://jo-production.vercel.app/" target="_blank">JO Production</a>
+<a href="https://leads-tracker-fev.netlify.app/" target="_blank">Leads Tracker</a>
+<div>Login System</div>
+<div>Library Management</div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<p>Email: fevenkorso21@gmail.com</p>
+<p><a href="https://github.com/Feven-korso">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/feven-korso-308848387/">LinkedIn</a></p>
+</section>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
